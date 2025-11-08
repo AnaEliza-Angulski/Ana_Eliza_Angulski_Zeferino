@@ -1,0 +1,143 @@
+/*Organização geral*/
+
+@media screen and (max-width: 1700px){
+        
+    body, ul, li, p{
+        margin: 0;
+        padding: 0;
+        list-style-type: none;
+        font-size: 1.2rem;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    a{
+        text-decoration: none;
+        color: white;
+    }
+
+    img{
+        max-width: 100%;
+        display: block;
+    }
+
+    header{
+        background-color: black;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .menu{
+        display: flex;
+    }
+
+    .menu li{
+        margin-left: 10px;
+        display: block;
+        padding: 10px;
+        font-size: 15px;
+    }
+
+    h3{
+        text-align: center;
+        margin-top: 100px;
+    }
+
+    .flex{
+
+        display: flex;
+        flex-wrap: wrap;
+        width: 90%;
+        max-width: 1400px;
+        margin: 0 auto;
+        gap: 1%;
+    }
+
+    .flex > article{
+        flex: 1 1 300px;
+        margin: 0 10px;
+    }
+
+    .flex > article p {
+        text-align: center;
+        color: gray;
+        font-size: 15px;
+        display: block;
+    }
+}
+
+/*Organização para mobile*/
+    @media screen and (max-width: 670px){
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+
+        }
+
+    .logo {
+        font-size: 40px;
+        font-weight: 700;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+        gap: 0px;
+        align-items: flex-end;
+    }
+
+
+    .menu li a{
+        display: block;
+        text-align: center;
+        font-size: 12px;
+        padding: 4px 6px;
+        background: gray;
+        color: white;
+        border: none;
+        min-width: 100px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    h2 {
+        font-size: 18px;
+        margin-top: 20px;
+    }
+
+    body {
+        padding: 0 10px;
+    }
+
+    .flex {
+    flex-direction: column; 
+    max-width: 100%;       
+    margin: 0;             
+    gap: 10px;             
+    }
+
+    .flex > article {
+        width: 100%;
+        margin: 0;
+    }
+
+    .flex > article img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+        .flex > article p {
+        text-align: center;
+        color: gray;
+        font-size: 15px;
+        display: block;
+    }
+}
